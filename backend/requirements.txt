@@ -1,0 +1,43 @@
+# HackEval backend. Use Python 3.12 (torch / openai-whisper may not install on 3.13+ yet).
+
+# API server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+
+# Database
+motor>=3.3.0
+pymongo>=4.6.0
+
+# Auth
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt==4.0.1            # newer bcrypt releases break passlib 1.7.4
+
+# AI: Gemini via its OpenAI-compatible endpoint (openai is only the client library)
+openai>=1.10.0
+# Groq: "Draft with AI" on the new-event form
+langchain-groq>=0.1.0
+
+# Repository analysis: lizard (complexity, 20+ languages) and ruff (Python lint)
+# run locally; jscpd is an npm tool: npm install -g jscpd
+GitPython>=3.1.40
+lizard>=1.17
+ruff>=0.5.0
+reportlab>=4.0.0
+
+# Decks and PDFs
+python-pptx>=0.6.21
+PyMuPDF>=1.23.0
+cloudinary>=1.38.0
+httpx>=0.26.0
+requests>=2.31.0
+
+# Background evaluations: Celery workers with Redis as the queue
+celery>=5.3.0
+redis>=5.0.0
+
+# Speech-to-text for the viva (runs locally; needs ffmpeg on PATH)
+openai-whisper>=20231117
+torch>=2.1.0

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+coverage/
+npm-debug.log*
+yarn-error.log*
+.idea/
+*.log   
+
+package-lock.json
+yarn.lock   
+*.local
+# Viva recordings waiting to be scored
+backend/uploads/
