@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+
+  --color-paper: #f7f6f2;
+  --color-card: #ffffff;
+  --color-ink: #17171a;
+  --color-muted: #6b6a65;
+  --color-faint: #9b9a94;
+  --color-line: #e4e2db;
+  --color-accent: #1d5c4b;
+  --color-accent-hover: #164a3c;
+  --color-accent-soft: #e6efea;
+  --color-warn: #8a5a12;
+  --color-warn-soft: #f6eedd;
+  --color-danger: #a3372a;
+  --color-danger-soft: #f7e6e3;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+}
+
+/* AI feedback is markdown; keep it readable without a typography plugin. */
+.prose-lite {
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+.prose-lite h1,
+.prose-lite h2,
+.prose-lite h3 {
+  font-weight: 600;
+  margin: 1.25em 0 0.4em;
+  font-size: 1rem;
+}
+.prose-lite h1:first-child,
+.prose-lite h2:first-child,
+.prose-lite h3:first-child {
+  margin-top: 0;
+}
+.prose-lite p {
+  margin: 0.5em 0;
+}
+.prose-lite ul,
+.prose-lite ol {
+  margin: 0.4em 0;
+  padding-left: 1.3em;
+}
+.prose-lite ul {
+  list-style: disc;
+}
+.prose-lite ol {
+  list-style: decimal;
+}
+.prose-lite li {
+  margin: 0.2em 0;
+}
+.prose-lite hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 1.25em 0;
+}
+.prose-lite code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: 3px;
+  padding: 0 0.25em;
+}
+.prose-lite pre {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+  padding: 0.75em;
+  overflow-x: auto;
+}
+.prose-lite pre code {
+  border: 0;
+  padding: 0;
+}
+.prose-lite table {
+  border-collapse: collapse;
+  margin: 0.5em 0;
+}
+.prose-lite th,
+.prose-lite td {
+  border: 1px solid var(--color-line);
+  padding: 0.3em 0.6em;
+  text-align: left;
+}
