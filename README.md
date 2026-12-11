@@ -199,8 +199,8 @@ Built the automated evaluation pipeline covering GitHub repository metrics, PPT 
 <tr>
 <td align="center" width="50%">
 
-### Akshay Purohit
-**ID:** `2318290` · **[@akshaypurohit04](https://github.com/akshaypurohit04)**
+### Aksh Kothiyal
+**ID:** `2318264`
 
 **Frontend Architecture & UI**
 
@@ -215,8 +215,8 @@ Designed and built the React 19 + Vite frontend including shared layout componen
 </td>
 <td align="center" width="50%">
 
-### Aksh Kotiyal
-**ID:** `2318264`
+### Akshay Purohit
+**ID:** `2318290` · **[@akshaypurohit04](https://github.com/akshaypurohit04)**
 
 **System Integration, QA & Documentation**
 
